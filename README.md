@@ -11,6 +11,8 @@
 
 ![VHA overview — Figure 2](figure/overview.png)
 
+![VHA+ overview](figure/overview-vhaplus.png)
+
 **VHA** assesses hallucination using High/Low Q/A. **VHA+** learns an image-based
 assessor from VHA scores. Higher scores indicate more hallucination relative to GT.
 
